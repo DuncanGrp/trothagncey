@@ -1,3 +1,5 @@
+import { asset } from '../lib/utils'
+
 export type ServiceIcon = 'compass' | 'scissors' | 'calendar' | 'radar' | 'handshake'
 
 export type Service = {
@@ -215,7 +217,7 @@ export const caseStudies: CaseStudy[] = [
     name: 'Zoe',
     handle: '@zoe.thrifts',
     niche: 'Fashion & thrift',
-    image: '/images/zoe.webp',
+    image: asset('images/zoe.webp'),
     alt: 'Zoe, a fashion creator, filming an outfit video on her phone in a clothing studio',
     quote:
       'I went from posting outfits into the void to my first paid brand deal in ten weeks. I finally know why my videos work.',
@@ -229,7 +231,7 @@ export const caseStudies: CaseStudy[] = [
     name: 'Nia',
     handle: '@nia.glows',
     niche: 'Beauty & skincare',
-    image: '/images/nia.webp',
+    image: asset('images/nia.webp'),
     alt: 'Nia, a beauty creator, filming a makeup tutorial at her vanity',
     quote:
       "TROTH didn't ask me to become someone else. They just made the real me make sense on the For You Page.",
@@ -243,7 +245,7 @@ export const caseStudies: CaseStudy[] = [
     name: 'Jules',
     handle: '@jules.moves',
     niche: 'Fitness & wellness',
-    image: '/images/jules.webp',
+    image: asset('images/jules.webp'),
     alt: 'Jules, a fitness creator, filming a workout video in front of a phone on a tripod in a sunlit loft gym',
     quote:
       'The strategy is so clear. I film for two hours on Sunday and my whole week is handled. My only job is showing up.',
@@ -262,7 +264,7 @@ export const testimonials: Testimonial[] = [
     name: 'Maya',
     handle: '@maya.mornings',
     niche: 'Lifestyle',
-    avatar: '/images/maya.webp',
+    avatar: asset('images/maya.webp'),
     avatarPosition: '50% 28%',
     result: '+38K followers in 90 days',
   },
@@ -272,7 +274,7 @@ export const testimonials: Testimonial[] = [
     name: 'Zoe',
     handle: '@zoe.thrifts',
     niche: 'Fashion & thrift',
-    avatar: '/images/zoe.webp',
+    avatar: asset('images/zoe.webp'),
     avatarPosition: '50% 27%',
     result: '5 brand deals in 90 days',
   },
@@ -282,7 +284,7 @@ export const testimonials: Testimonial[] = [
     name: 'Andre',
     handle: '@andre.eats',
     niche: 'Food & recipes',
-    avatar: '/images/andre.webp',
+    avatar: asset('images/andre.webp'),
     avatarPosition: '50% 30%',
     result: '1.2M views on one video',
   },
@@ -292,7 +294,7 @@ export const testimonials: Testimonial[] = [
     name: 'Nia',
     handle: '@nia.glows',
     niche: 'Beauty & skincare',
-    avatar: '/images/nia.webp',
+    avatar: asset('images/nia.webp'),
     avatarPosition: '50% 30%',
     result: '4.6K → 38.9K followers',
   },

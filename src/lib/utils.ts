@@ -20,3 +20,9 @@ export function scrollToId(id: string) {
 export function cx(...classes: Array<string | false | null | undefined>) {
   return classes.filter(Boolean).join(' ')
 }
+
+// Resolve a file in /public against Vite's base URL so the site works
+// from the domain root or any subpath (e.g. GitHub Pages project sites).
+export function asset(path: string) {
+  return `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`
+}

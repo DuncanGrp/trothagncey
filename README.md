@@ -27,6 +27,24 @@ The production build in `dist/` is fully static and can be deployed to any stati
 (Netlify, Vercel, Cloudflare Pages, GitHub Pages, S3, etc.). No server is required unless
 you connect a form backend (see below).
 
+### Deploying to GitHub Pages
+
+This repo ships with `.github/workflows/static.yml`, which runs `npm ci` and
+`npm run build` on every push to `main`, then publishes the compiled `dist/` folder to
+GitHub Pages.
+
+One-time setup on GitHub: open **Settings → Pages** and set **Source** to
+**GitHub Actions**. (If the repo uses GitHub's default "Static HTML" workflow, it must be
+replaced — that workflow uploads the raw repo, which shows a white screen because
+browsers cannot run `src/main.tsx` directly.)
+
+The site then goes live at `https://<your-username>.github.io/<repo-name>/`.
+`vite.config.ts` sets `base: './'` and every image is resolved through the `asset()`
+helper in `src/lib/utils.ts`, so the build works from the domain root or any subpath
+with no extra configuration. If you ever rename the repo, nothing needs changing.
+
+> Never commit `dist/` manually — the GitHub Actions workflow builds it for you.
+
 ---
 
 ## Project structure

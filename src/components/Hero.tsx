@@ -10,14 +10,14 @@ import {
   TrendingUp,
 } from 'lucide-react'
 import { heroStats } from '../data/content'
-import { cx } from '../lib/utils'
+import { asset, cx } from '../lib/utils'
 import { Counter, Reveal, Sparkle, Stars } from './ui'
 
 const avatars = [
-  { src: '/images/maya.webp', position: '50% 28%' },
-  { src: '/images/zoe.webp', position: '50% 27%' },
-  { src: '/images/andre.webp', position: '50% 30%' },
-  { src: '/images/nia.webp', position: '50% 30%' },
+  { src: asset('images/maya.webp'), position: '50% 28%' },
+  { src: asset('images/zoe.webp'), position: '50% 27%' },
+  { src: asset('images/andre.webp'), position: '50% 30%' },
+  { src: asset('images/nia.webp'), position: '50% 30%' },
 ]
 
 function PhoneMockup({
@@ -289,7 +289,7 @@ export function Hero({ onNavigate }: { onNavigate: (id: string) => void }) {
                 {/* Secondary phone */}
                 <div className="absolute left-0 top-[62px] z-10 w-[42%] rotate-[-7deg] sm:left-[4px] sm:top-[72px]">
                   <PhoneMockup
-                    src="/images/andre.webp"
+                    src={asset('images/andre.webp')}
                     handle="@andre.eats"
                     caption="15-minute high-protein bowl 🍅"
                     likes="96.2K"
@@ -302,7 +302,7 @@ export function Hero({ onNavigate }: { onNavigate: (id: string) => void }) {
                 {/* Main phone */}
                 <div className="absolute right-0 top-0 z-20 w-[59%] rotate-[3deg] sm:right-[12px]">
                   <PhoneMockup
-                    src="/images/maya.webp"
+                    src={asset('images/maya.webp')}
                     handle="@maya.mornings"
                     caption="the 5am reset that actually stuck 🌿"
                     likes="284K"
